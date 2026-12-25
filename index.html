@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>trivia quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>trivia quiz</h1>
+      <button id="theme-toggle" type="button">theme</button>
+    </header>
+    <section id="quiz-card" class="card">
+      <div class="meta">
+        <span id="question-category">category</span>
+        <span id="question-number" class="mono">1 / 10</span>
+      </div>
+      <h2 id="question-text">loading question</h2>
+      <div id="options-list" class="options">
+      </div>
+      <div class="actions">
+        <button id="next-btn" type="button" disabled>next question</button>
+      </div>
+    </section>
+    <section id="results-card" class="card hidden">
+      <h2>quiz complete</h2>
+      <p>you scored <span id="final-score" class="mono">0</span> out of <span id="total-questions" class="mono">10</span></p>
+      <button id="restart-btn" type="button">try again</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
